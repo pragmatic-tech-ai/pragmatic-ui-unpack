@@ -1,5 +1,12 @@
 # pragmatic-ui-unpack
 
+> **Retired at 0.1.2.** The signed-UI-artifact / in-cluster-registry route this init
+> container served has been removed from the platform; **env-server Publish is now the one
+> route** by which an application's UI reaches an environment. No new version will be
+> published. GitHub Packages cannot deprecate an image, so `ghcr.io/pragmatic-tech-ai/pragmatic-ui-unpack`
+> stays on GHCR at `0.1.2` for historical releases that still reference it; the platform
+> engine (`0.1.0-early.40` onward) no longer deploys it.
+
 The UI-unpack init container (`ghcr.io/pragmatic-tech-ai/pragmatic-ui-unpack`). It pulls one signed UI artifact from an
 OCI registry, pins its manifest digest, verifies the signature against the trusted public keys, unpacks the version tree
 (`<app>/<version>/ui/...`, `<app>/<version>/application.json`) and only then writes the `<app>/live` pointer, then exits.
