@@ -18,9 +18,9 @@
     "typecheck": "tsc --noEmit && tsc --noEmit -p tests/tsconfig.json"
   },
   "dependencies": {
-    "@pragmatic-tech-ai/pragmatic-component": "^0.18.8",
-    "@pragmatic-tech-ai/pragmatic-configuration-runtime": "^0.18.8",
-    "@pragmatic-tech-ai/pragmatic-release-toolkit": "^0.18.8",
+    "@pragmatic-tech-ai/pragmatic-component": "^0.31.0",
+    "@pragmatic-tech-ai/pragmatic-configuration-runtime": "^0.31.0",
+    "@pragmatic-tech-ai/pragmatic-release-toolkit": "^0.31.0",
     "@pragmatic-tech-ai/todl-runtime": "^0.7.1"
   },
   "devDependencies": {
