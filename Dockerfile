@@ -62,6 +62,7 @@ RUN groupadd --system --gid 10001 pragmatic && useradd --system --create-home --
 WORKDIR /workspace/pragmatic-ui-unpack
 
 FROM runtime AS pragmatic-ui-unpack
+RUN apt-get update && apt-get install -y --no-install-recommends ca-certificates && rm -rf /var/lib/apt/lists/*
 COPY --from=build /workspace/pragmatic-ui-unpack/package.json /workspace/pragmatic-ui-unpack/package.json
 COPY --from=build /workspace/pragmatic-ui-unpack/node_modules /workspace/pragmatic-ui-unpack/node_modules
 COPY --from=build /workspace/pragmatic-ui-unpack/dist /workspace/pragmatic-ui-unpack/dist
